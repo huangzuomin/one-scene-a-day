@@ -48,6 +48,11 @@
       "time": "2026-11-20T21:15+08:00",
       "step": "step10",
       "note": "Critic 完成：8.75（70/80），verdict=强，建议精选；模板A静观四拍：f01 开场主角已在画中/f04 身份锁零换装/f08 竖筹特写/f11 烛光沿筹阵亮起=Rule-508 光学转折家族第 19 样本/f15 侧影凝视 hold；微瑕=①落筹姿态漂移：竹筹竖立非平放（L-zuchongzhi-01，R-304 家族新样本，良性成签名帧）②筹阵网格席化（L-zuchongzhi-02）③终帧侧影→三分之四面轻微漂移良性；Rule-505 零泄漏、Rule-509 再复现；采用 j01，不重拍"
+    },
+    {
+      "time": "2026-11-20T21:20+08:00",
+      "step": "step11/12",
+      "note": "收尾完成：gen_site 43 夜重生（最新第 48 夜）、gen_publish 2026-11-20 包已生成、审片页已插第 48 夜卡片、gitpush_api 推送 87cee63a；运维注：轮询脚本 /tmp/poll_1120.py 在 DONE 分支撞 AttributeError（content[].data 为 JSON 字符串非 dict，PIPELINE 所述 data.url 提取口径已过期），已修并沉淀为 tools/xyq/poll_job.py（通用参数版），下次直接用它"
     }
   ],
   "project": "2026-11-20-zuchongzhi-last-rod",
