@@ -1,0 +1,17 @@
+{"poll": 1, "state": 2, "status": "running", "time": "2026-11-28T13:09:11"}
+{"poll": 2, "state": 2, "status": "running", "time": "2026-11-28T13:09:42"}
+{"poll": 3, "state": 2, "status": "running", "time": "2026-11-28T13:10:14"}
+{"poll": 4, "state": 2, "status": "running", "time": "2026-11-28T13:10:46"}
+{"poll": 5, "state": 2, "status": "running", "time": "2026-11-28T13:11:17"}
+{"poll": 6, "state": 2, "status": "running", "time": "2026-11-28T13:11:48"}
+{"poll": 7, "state": 2, "status": "running", "time": "2026-11-28T13:12:20"}
+{"poll": 8, "state": 2, "status": "running", "time": "2026-11-28T13:12:51"}
+{"poll": 9, "state": 2, "status": "running", "time": "2026-11-28T13:13:23"}
+{"poll": 10, "state": 2, "status": "running", "time": "2026-11-28T13:13:54"}
+{"poll": 11, "state": 2, "status": "running", "time": "2026-11-28T13:14:26"}
+{"poll": 12, "state": 2, "status": "running", "time": "2026-11-28T13:14:58"}
+{"poll": 13, "state": 2, "status": "running", "time": "2026-11-28T13:15:29"}
+{"poll": 14, "state": 2, "status": "running", "time": "2026-11-28T13:16:01"}
+{"poll": 15, "state": 2, "status": "running", "time": "2026-11-28T13:16:32"}
+{"poll": 16, "state": 3, "status": "done", "urls": [], "time": "2026-11-28T13:17:04"}
+{"poll": "manual", "state": 3, "status": "done-url-recovered", "detail": "URL recovered manually from artifact biz/x_data_video data.video.download_url; poll_job.py patched to extract nested video url/download_url", "time": "2026-11-28T21:20+08:00"}

@@ -1,0 +1,72 @@
+{
+  "channel": "baseline-2.0/15s",
+  "credits_estimate": 90,
+  "date": "2026-11-28",
+  "day_no": 49,
+  "history": [
+    {
+      "note": "选题 T024《汴京城头火器第一次轰鸣》（科技，potential 7，recommend 低）；七日标签窗实测：近 7 夜（11-21~11-27）全部合规空夜，窗内无标签，科技（T046 11-20）已出窗；approved 池仅剩科技 2 条，T024（potential 7）高于 T016（potential 6，苹果轶事本体置信 C），且 T024 为模板 B 复核样本、火器记载 B 级，取 T024；事件未重复使用；topics.json 已标 used。",
+      "step": "step1",
+      "time": "2026-11-28T21:00+08:00"
+    },
+    {
+      "note": "研究完成，research.md（《武经总要》1044 火药配方 A 级；唐福献火球 1000 年 A 级；靖康元年霹雳炮守城 B 级；霹雳炮布包/陶罐形制 B 级；“第一次轰鸣”具体夜晚 C 级艺术集中；Rule-505 图案自检：夯土城垛/无字旗帜/单主角/封堵城头补光；Rule-507 霹雳炮独有特征清单）",
+      "step": "step2",
+      "time": "2026-11-28T21:00+08:00"
+    },
+    {
+      "note": "创意概念完成，concept.json：模板 B 动作五拍；核心瞬间=火器手点燃引线抛起火球，火球炸开照亮城垛，火器手抬眼；年龄锚点二十五岁上下",
+      "step": "step3",
+      "time": "2026-11-28T21:00+08:00"
+    },
+    {
+      "note": "脚本完成，script.md（2 个镜头组，1 次转折，声音暗示；转折=火球炸开一团火光照亮城垛，Rule-508 光学/物质现象；开场第一帧主角已在画中，L-bisheng-03 教训）",
+      "step": "step4",
+      "time": "2026-11-28T21:00+08:00"
+    },
+    {
+      "note": "分镜完成，storyboard.json（5 格，2.5/3/3/3/3.5；起止运镜已写，终帧中景侧影起止姿态+景别回落双重锚定；抛掷动作起止姿态双重锚定：蹲身点火→起身抛掷→抛后空手收回，L-bisheng-02 教训）",
+      "step": "step5",
+      "time": "2026-11-28T21:00+08:00"
+    },
+    {
+      "note": "简报完成，prompt.txt（R-401 adherence 约束段+v1.6 预防句已附；身份锁重复两次；霹雳炮否定式注记；火球单点暖光；零可读汉字）",
+      "step": "step6",
+      "time": "2026-11-28T21:00+08:00"
+    },
+    {
+      "note": "预算熔断通过：今日 0/2；基线 2.0/15s=90 分记账；submit_once 一次提交成功 thread=skill_f87504ef-d5f8-45fb-a67c-e8d5c96a4176 run=skill_4b94bce1-af8e-4644-8f7a-5bf3f57b2370；台账当日 1 次、账期累计 5 次／450 分",
+      "step": "step7/8",
+      "time": "2026-11-28T21:00+08:00"
+    },
+    {
+      "note": "j01 轮询完结（run state=3，8 次约 4 分钟）但无成片：artifact code=12023 平台内容审核驳回（火药球点燃、抛掷、空中炸开触发安全审核），failure_log.md 已写；poll_job.py 已补丁（解析 string 型 data、12023 判 REJECTED）；按 Step 7 当日可提交 2 次，启动 j02：简报弱化爆炸表现（去火药/炸开/硝烟/轰鸣措辞，转折改为焰球火光骤亮后燃尽散落），prompt_j02.txt 已写",
+      "step": "step8-result",
+      "time": "2026-11-28T21:00+08:00"
+    },
+    {
+      "note": "j02 提交成功 thread=skill_2b5615db-c5a5-4e0d-bf54-3f07baec2d59 run=skill_959da90a-add0-4e13-8d15-74f7bfa2b8d6；台账当日 2 次（额度用满）、账期累计 6 次／540 分",
+      "step": "step7/8-j02",
+      "time": "2026-11-28T21:00+08:00"
+    },
+    {
+      "note": "j02 轮询完结（run state=3，16 次约 8 分钟）；poll_job.py 的 DONE 分支未取到 URL——成片 URL 藏在 artifact 的 biz/x_data_video data.video.download_url（string 型嵌套），poll_job.py 已再补丁；人工拉线程取回 URL，curl 一次直下 6.27MB 完整（15.104s/1280x720，seedance2.0_fast_vision 实证）；成片已复制为项目根 video.mp4；fetch_manifest.json 已写",
+      "step": "step9",
+      "time": "2026-11-28T21:00+08:00"
+    },
+    {
+      "note": "Critic 完成：抽帧 15 帧，审看 f01/f04/f06/f08/f10/f12/f15 七帧；八维 65/80=8.13（视觉 8/人物 9/时代 7/镜头 9/故事 8/情绪 8/创意 8/发布 8）；verdict=采用，建议发布（人工复核 f10 烟花式绽放）；Rule-508 家族第 20 样本（变体：火光骤亮、未照亮城垛）、Rule-509 再复现、Rule-510 第 7 样本（终帧轻微漂移良性）、Rule-507 同功能现代替代物第 2 样本（焰球→烟花）；模板 B 复核成立；evaluation.json 已写",
+      "step": "step10",
+      "time": "2026-11-28T21:00+08:00"
+    },
+    {
+      "note": "收尾：gen_site 44 夜重生（最新第 49 夜）、gen_publish 2026-11-28 包已生成、审片页已插第 49 夜卡片；待复核队列 23 部",
+      "step": "step11",
+      "time": "2026-11-28T21:00+08:00"
+    }
+  ],
+  "project": "2026-11-28-bianjing-huoqi",
+  "status": "evaluated",
+  "title": "汴京城头火器第一次轰鸣",
+  "topic_id": "T024"
+}
