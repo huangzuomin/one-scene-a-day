@@ -1,6 +1,20 @@
 {
  "films": [
   {
+   "topicId": "T024",
+   "title": "汴京城头火器第一次轰鸣",
+   "event": "火药用于战争",
+   "year": "北宋末",
+   "tag": "科技",
+   "usedDate": "2026-11-28",
+   "project": "2026-11-28-bianjing-huoqi",
+   "aiScore": 8.13,
+   "humanRating": null,
+   "humanResult": null,
+   "filmStatus": "film",
+   "resultText": null
+  },
+  {
    "topicId": "T046",
    "title": "祖冲之的最后一根算筹",
    "event": "圆周率密率演算落定",
@@ -673,19 +687,6 @@
    "reason": "人工排除：敏感/疲劳题材（原站点 QUEUE_EXCLUDE）"
   },
   {
-   "topicId": "T024",
-   "title": "汴京城头火器第一次轰鸣",
-   "event": "火药用于战争",
-   "year": "北宋末",
-   "tag": "科技",
-   "potential": 7,
-   "status": "approved",
-   "recommend": "低",
-   "pitch": "汴京城头火器第一次轰鸣。火药军用记载置信 B，战争边线题材。",
-   "proposedDate": "2026-08-22",
-   "reason": null
-  },
-  {
    "topicId": "T025",
    "title": "瞭望员的三十秒：冰山在前",
    "event": "泰坦尼克沉没",
@@ -1078,6 +1079,12 @@
  ],
  "creditDays": [
   {
+   "date": "2026-11-28",
+   "generations": 2,
+   "creditEstimate": 180,
+   "note": "第49夜 T024 汴京城头火器第一次轰鸣（科技）；基线 2.0/15s，j01 提交成功后平台审核驳回（code 12023，无成片），j02 弱化爆炸表现重提交成功；当日 2 次额度用满，估算 180 分；配额新账期 0/6 保持"
+  },
+  {
    "date": "2026-11-20",
    "generations": 1,
    "creditEstimate": 90,
@@ -1372,8 +1379,8 @@
   "priceSd20": 90,
   "priceSd25": 300,
   "cycleLabel": "2026-11-11 ~ 2026-12-11（账期）",
-  "cycleSubmissions": 4,
-  "cycleSpentEstimate": 360,
+  "cycleSubmissions": 6,
+  "cycleSpentEstimate": 540,
   "weekLabel": "2026-W47",
   "weekSpent": 90,
   "balanceActual": 0,

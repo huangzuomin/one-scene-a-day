@@ -63,6 +63,16 @@
       "note": "收尾：gen_site 44 夜重生（最新第 49 夜）、gen_publish 2026-11-28 包已生成、审片页已插第 49 夜卡片；待复核队列 23 部",
       "step": "step11",
       "time": "2026-11-28T21:00+08:00"
+    },
+    {
+      "note": "发布：gitpush_api 推送 9a695d4d（59 文件，含 11-22~11-27 积压的 skipped 状态文件一并同步）；本地 site/index.html 已含第 49 夜；线上页面抽查中（文本抓取缓存仍为 13:25 UTC 旧快照，待 live browser 核验）",
+      "step": "step12",
+      "time": "2026-11-28T21:00+08:00"
+    },
+    {
+      "note": "线上核验闭环：首次 live browser 检查（21:25）与复核（21:27）均显示第 48 夜——系同一浏览器窗口缓存所致（复核在部署完成 13:26:20Z 后约 1 分钟、仍命中旧页）；13:28:14Z 带缓存参数直取 scene.huangzuomin.com 已见第 49 夜上线；远端 main 的 site/index.html 亦含第 49 夜；Pages 部署 9a695d4d success",
+      "step": "step12-verify",
+      "time": "2026-11-28T21:00+08:00"
     }
   ],
   "project": "2026-11-28-bianjing-huoqi",
