@@ -1,6 +1,6 @@
 {
   "schema": "topics/1",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "note": "选题池唯一事实源。状态机：candidate(待审) → approved(可批拍) → used(已拍)；旁路 rejected(否决，事件永不复提) / blocked(冻结)。治理规则见 PIPELINE.md §6。",
   "topics": [
     {
@@ -1184,11 +1184,13 @@
       "tag": "战争",
       "potential": 8,
       "risk_note": "事件 A 级（《三国志·武帝纪》载曹操夜袭乌巢烧粮）；单主角（曹操）+乌巢粮仓单空间+一转折（举火→粮仓火光冲天）；火光场景须 L-009 自检（防现代消防/防戏剧化铠甲）；建议模板A静观",
-      "status": "approved",
+      "status": "used",
       "source": "ai_weekly",
       "proposed_date": "2026-11-22",
       "recommend": "高",
-      "pitch": "黎明前，曹操举起火把的一瞬，乌巢粮仓的火光冲天——一夜烧尽袁绍的粮草（补战争 candidate 仅 1 条的深度缺口，T057 移入 stale 后战争高推荐断档，Rule-509 冷暖变体）"
+      "pitch": "黎明前，曹操举起火把的一瞬，乌巢粮仓的火光冲天——一夜烧尽袁绍的粮草（补战争 candidate 仅 1 条的深度缺口，T057 移入 stale 后战争高推荐断档，Rule-509 冷暖变体）",
+      "used_date": "2026-12-02",
+      "project": "2026-12-02-guandu-wuchao"
     },
     {
       "id": "T076",
