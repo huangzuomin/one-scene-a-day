@@ -1328,11 +1328,13 @@
       "tag": "探索发现",
       "potential": 7,
       "risk_note": "事件 A 级（1492 年 10 月 12 日凌晨望见陆地为航海日志记载）；单主角（瞭望手）+桅顶单空间+一转折（海平线亮起→高喊）；晨光地平线为 Rule-508 光学家族；建议模板A静观",
-      "status": "approved",
+      "status": "used",
       "source": "ai_weekly",
       "proposed_date": "2026-11-29",
       "recommend": "中",
-      "pitch": "凌晨两点，桅顶的瞭望手望见海平线亮起——旧大陆与新大陆的第一次相见（补探索发现 candidate 深度缺口）"
+      "pitch": "凌晨两点，桅顶的瞭望手望见海平线亮起——旧大陆与新大陆的第一次相见（补探索发现 candidate 深度缺口）",
+      "used_date": "2026-12-04",
+      "project": "2026-12-04-columbus-lookout"
     },
     {
       "id": "T086",
