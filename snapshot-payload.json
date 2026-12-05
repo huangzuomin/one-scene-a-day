@@ -1,6 +1,34 @@
 {
  "films": [
   {
+   "topicId": "T085",
+   "title": "哥伦布的瞭望手望见陆地",
+   "event": "1492年10月12日凌晨，圣玛丽亚号瞭望手罗德里戈高喊「陆地！」",
+   "year": "1492 · 大西洋",
+   "tag": "探索发现",
+   "usedDate": "2026-12-04",
+   "project": "2026-12-04-columbus-lookout",
+   "aiScore": 8.63,
+   "humanRating": null,
+   "humanResult": null,
+   "filmStatus": "film",
+   "resultText": null
+  },
+  {
+   "topicId": "T070",
+   "title": "培雷火山爆发前夜",
+   "event": "1902年5月8日培雷火山爆发，圣皮埃尔城在火山灰云下覆灭",
+   "year": "1902 · 马提尼克",
+   "tag": "灾难",
+   "usedDate": "2026-12-03",
+   "project": "2026-12-03-pelei-huoshan",
+   "aiScore": 8.63,
+   "humanRating": null,
+   "humanResult": null,
+   "filmStatus": "film",
+   "resultText": null
+  },
+  {
    "topicId": "T075",
    "title": "官渡之战：乌巢的火把",
    "event": "200年官渡之战，曹操率军夜袭乌巢，烧袁绍粮草",
@@ -949,19 +977,6 @@
    "reason": null
   },
   {
-   "topicId": "T070",
-   "title": "培雷火山爆发前夜",
-   "event": "1902年5月8日培雷火山爆发，圣皮埃尔城在火山灰云下覆灭",
-   "year": "1902 · 马提尼克",
-   "tag": "灾难",
-   "potential": 8,
-   "status": "approved",
-   "recommend": "高",
-   "pitch": "1902 年圣皮埃尔，火山灰云压顶的夜里，一名水手仰望天边裂开的火光——灾难先以天空抵达（补灾难 used 仅 2 部的全系列最少缺口，Rule-509 冷暖对撞变体）",
-   "proposedDate": "2026-11-15",
-   "reason": null
-  },
-  {
    "topicId": "T071",
    "title": "埃拉托色尼测量地球",
    "event": "约公元前240年夏至，埃拉托色尼以塞尼井中阳光与亚历山大城影子测出地球周长",
@@ -1131,19 +1146,6 @@
    "reason": null
   },
   {
-   "topicId": "T085",
-   "title": "哥伦布的瞭望手望见陆地",
-   "event": "1492年10月12日凌晨，圣玛丽亚号瞭望手罗德里戈高喊「陆地！」",
-   "year": "1492 · 大西洋",
-   "tag": "探索发现",
-   "potential": 7,
-   "status": "approved",
-   "recommend": "中",
-   "pitch": "凌晨两点，桅顶的瞭望手望见海平线亮起——旧大陆与新大陆的第一次相见（补探索发现 candidate 深度缺口）",
-   "proposedDate": "2026-11-29",
-   "reason": null
-  },
-  {
    "topicId": "T086",
    "title": "大运河的第一锹土",
    "event": "605年隋炀帝下令开凿通济渠，大运河工程破土",
@@ -1184,6 +1186,18 @@
   }
  ],
  "creditDays": [
+  {
+   "date": "2026-12-04",
+   "generations": 1,
+   "creditEstimate": 90,
+   "note": "第53夜 T085 基线 2.0/15s（90 分），submit_once j01 一次提交成功；配额新账期 0/6 保持"
+  },
+  {
+   "date": "2026-12-03",
+   "generations": 1,
+   "creditEstimate": 90,
+   "note": "第52夜 T070 培雷火山爆发前夜（灾难）；基线 2.0/15s（90 分），submit_once 一次提交成功；配额新账期 0/6 保持"
+  },
   {
    "date": "2026-12-02",
    "generations": 1,
@@ -1497,8 +1511,8 @@
   "priceSd20": 90,
   "priceSd25": 300,
   "cycleLabel": "2026-11-11 ~ 2026-12-11（账期）",
-  "cycleSubmissions": 8,
-  "cycleSpentEstimate": 720,
+  "cycleSubmissions": 10,
+  "cycleSpentEstimate": 900,
   "weekLabel": "2026-W48",
   "weekSpent": 180,
   "balanceActual": 0,
