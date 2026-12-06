@@ -1,6 +1,20 @@
 {
  "films": [
   {
+   "topicId": "T073",
+   "title": "泰姬陵的最后一块大理石",
+   "event": "泰姬陵约1648年落成，最后一块白色大理石安放就位",
+   "year": "约1648年 · 阿格拉",
+   "tag": "营造",
+   "usedDate": "2026-12-05",
+   "project": "2026-12-05-tajmahal-last-marble",
+   "aiScore": 8.75,
+   "humanRating": null,
+   "humanResult": null,
+   "filmStatus": "film",
+   "resultText": null
+  },
+  {
    "topicId": "T085",
    "title": "哥伦布的瞭望手望见陆地",
    "event": "1492年10月12日凌晨，圣玛丽亚号瞭望手罗德里戈高喊「陆地！」",
@@ -1003,19 +1017,6 @@
    "reason": null
   },
   {
-   "topicId": "T073",
-   "title": "泰姬陵的最后一块大理石",
-   "event": "泰姬陵约1648年落成，最后一块白色大理石安放就位",
-   "year": "约1648年 · 阿格拉",
-   "tag": "营造",
-   "potential": 7,
-   "status": "approved",
-   "recommend": "中",
-   "pitch": "最后一块大理石落下，整座白色陵寝在晨光中一次显现——印度地域首条（Rule-509 变体）",
-   "proposedDate": "2026-11-15",
-   "reason": null
-  },
-  {
    "topicId": "T074",
    "title": "爱迪生点亮第一盏电灯",
    "event": "1879年10月21日爱迪生在门洛帕克实验室点亮第一盏可实用白炽灯，持续发光约13小时",
@@ -1186,6 +1187,12 @@
   }
  ],
  "creditDays": [
+  {
+   "date": "2026-12-05",
+   "generations": 1,
+   "creditEstimate": 90,
+   "note": "第54夜 T073 泰姬陵的最后一块大理石（营造）；基线 2.0/15s=90 分；submit_once 一次提交成功；配额新账期 0/6 保持"
+  },
   {
    "date": "2026-12-04",
    "generations": 1,
@@ -1511,8 +1518,8 @@
   "priceSd20": 90,
   "priceSd25": 300,
   "cycleLabel": "2026-11-11 ~ 2026-12-11（账期）",
-  "cycleSubmissions": 10,
-  "cycleSpentEstimate": 900,
+  "cycleSubmissions": 11,
+  "cycleSpentEstimate": 990,
   "weekLabel": "2026-W48",
   "weekSpent": 180,
   "balanceActual": 0,
