@@ -1,6 +1,20 @@
 {
  "films": [
   {
+   "topicId": "T074",
+   "title": "爱迪生点亮第一盏电灯",
+   "event": "1879年10月21日爱迪生在门洛帕克实验室点亮第一盏可实用白炽灯，持续发光约13小时",
+   "year": "1879 · 门洛帕克",
+   "tag": "科技",
+   "usedDate": "2026-12-07",
+   "project": "2026-12-07-edison-first-light",
+   "aiScore": 8.5,
+   "humanRating": null,
+   "humanResult": null,
+   "filmStatus": "film",
+   "resultText": null
+  },
+  {
    "topicId": "T072",
    "title": "利玛窦画出第一张中文世界地图",
    "event": "1602年利玛窦在北京刊刻《坤舆万国全图》，中国第一次出现在中文世界地图中央",
@@ -1018,19 +1032,6 @@
    "reason": null
   },
   {
-   "topicId": "T074",
-   "title": "爱迪生点亮第一盏电灯",
-   "event": "1879年10月21日爱迪生在门洛帕克实验室点亮第一盏可实用白炽灯，持续发光约13小时",
-   "year": "1879 · 门洛帕克",
-   "tag": "科技",
-   "potential": 7,
-   "status": "approved",
-   "recommend": "中",
-   "pitch": "灯丝亮起的一瞬，黑暗实验室被一盏暖光点亮——补科技 candidate＝0 的空白（Rule-508 光学家族）",
-   "proposedDate": "2026-11-15",
-   "reason": null
-  },
-  {
    "topicId": "T076",
    "title": "万神殿穹顶的正午光柱",
    "event": "哈德良重建的万神殿落成（约118-125年），阳光穿过穹顶圆孔",
@@ -1253,6 +1254,12 @@
   }
  ],
  "creditDays": [
+  {
+   "date": "2026-12-07",
+   "generations": 1,
+   "creditEstimate": 90,
+   "note": "第56夜 T074 爱迪生点亮第一盏电灯（科技）；基线 2.0/15s=90 分；submit_once 一次提交"
+  },
   {
    "date": "2026-12-06",
    "generations": 1,
@@ -1590,8 +1597,8 @@
   "priceSd20": 90,
   "priceSd25": 300,
   "cycleLabel": "2026-11-11 ~ 2026-12-11（账期）",
-  "cycleSubmissions": 12,
-  "cycleSpentEstimate": 1080,
+  "cycleSubmissions": 13,
+  "cycleSpentEstimate": 1170,
   "weekLabel": "2026-W49",
   "weekSpent": 450,
   "balanceActual": 0,
