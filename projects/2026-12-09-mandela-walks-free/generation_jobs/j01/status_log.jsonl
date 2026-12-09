@@ -1,0 +1,15 @@
+{"poll": 1, "state": 2, "status": "running", "time": "2026-12-09T13:00:11"}
+{"poll": 2, "state": 2, "status": "running", "time": "2026-12-09T13:00:42"}
+{"poll": 3, "state": 2, "status": "running", "time": "2026-12-09T13:01:15"}
+{"poll": 4, "state": 2, "status": "running", "time": "2026-12-09T13:01:46"}
+{"poll": 5, "state": 2, "status": "running", "time": "2026-12-09T13:02:18"}
+{"poll": 6, "state": 2, "status": "running", "time": "2026-12-09T13:02:49"}
+{"poll": 7, "state": 2, "status": "running", "time": "2026-12-09T13:03:20"}
+{"poll": 8, "state": 2, "status": "running", "time": "2026-12-09T13:03:52"}
+{"poll": 9, "state": 2, "status": "running", "time": "2026-12-09T13:04:23"}
+{"poll": 10, "state": 2, "status": "running", "time": "2026-12-09T13:04:54"}
+{"poll": 11, "state": 2, "status": "running", "time": "2026-12-09T13:05:26"}
+{"poll": 12, "state": 2, "status": "running", "time": "2026-12-09T13:05:57"}
+{"poll": 13, "state": 2, "status": "running", "time": "2026-12-09T13:06:28"}
+{"poll": 14, "state": 2, "status": "running", "time": "2026-12-09T13:06:59"}
+{"poll": 15, "state": 3, "status": "rejected", "urls": [], "reject_reason": "视频可能不合规，请修改后重试", "time": "2026-12-09T13:07:31"}

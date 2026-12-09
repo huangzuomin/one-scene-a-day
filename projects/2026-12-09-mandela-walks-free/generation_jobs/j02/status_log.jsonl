@@ -1,0 +1,9 @@
+{"poll": 1, "state": 2, "status": "running", "time": "2026-12-09T13:08:06"}
+{"poll": 2, "state": 2, "status": "running", "time": "2026-12-09T13:08:38"}
+{"poll": 3, "state": 2, "status": "running", "time": "2026-12-09T13:09:09"}
+{"poll": 4, "state": 2, "status": "running", "time": "2026-12-09T13:09:44"}
+{"poll": 5, "state": 2, "status": "running", "time": "2026-12-09T13:10:15"}
+{"poll": 6, "state": 2, "status": "running", "time": "2026-12-09T13:10:47"}
+{"poll": 7, "state": 2, "status": "running", "time": "2026-12-09T13:11:18"}
+{"poll": 8, "state": 2, "status": "running", "time": "2026-12-09T13:11:49"}
+{"poll": 9, "state": 3, "status": "rejected", "urls": [], "reject_reason": "输入文本可能涉及第三方享有权利的内容。", "time": "2026-12-09T13:12:21"}

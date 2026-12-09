@@ -1,6 +1,20 @@
 {
  "films": [
   {
+   "topicId": "T068",
+   "title": "汝窑开窑：天青色初现",
+   "event": "北宋汝窑开窑",
+   "year": "北宋 · 汝州",
+   "tag": "艺术",
+   "usedDate": "2026-12-08",
+   "project": "2026-12-08-ruyao-kaiyao",
+   "aiScore": 8.38,
+   "humanRating": null,
+   "humanResult": null,
+   "filmStatus": "film",
+   "resultText": null
+  },
+  {
    "topicId": "T074",
    "title": "爱迪生点亮第一盏电灯",
    "event": "1879年10月21日爱迪生在门洛帕克实验室点亮第一盏可实用白炽灯，持续发光约13小时",
@@ -993,19 +1007,6 @@
    "reason": null
   },
   {
-   "topicId": "T068",
-   "title": "汝窑开窑：天青色初现",
-   "event": "北宋汝窑开窑",
-   "year": "北宋 · 汝州",
-   "tag": "艺术",
-   "potential": 7,
-   "status": "approved",
-   "recommend": "中",
-   "pitch": "窑门开启的一瞬，天青色在窑火余烬中显现——窑址考古可考，补艺术候选仅 1 条的深度缺口，Rule-508 物质现象家族候选",
-   "proposedDate": "2026-11-08",
-   "reason": null
-  },
-  {
    "topicId": "T069",
    "title": "曼德拉走出监狱",
    "event": "1990年2月11日曼德拉在维克托·韦斯特监狱服刑27年后获释，走出监狱大门",
@@ -1254,6 +1255,12 @@
   }
  ],
  "creditDays": [
+  {
+   "date": "2026-12-08",
+   "generations": 1,
+   "creditEstimate": null,
+   "note": "第57夜 T068 基线 2.0/15s 一次提交（待轮询确认）"
+  },
   {
    "date": "2026-12-07",
    "generations": 1,
@@ -1597,8 +1604,8 @@
   "priceSd20": 90,
   "priceSd25": 300,
   "cycleLabel": "2026-11-11 ~ 2026-12-11（账期）",
-  "cycleSubmissions": 13,
-  "cycleSpentEstimate": 1170,
+  "cycleSubmissions": 14,
+  "cycleSpentEstimate": 1260,
   "weekLabel": "2026-W49",
   "weekSpent": 450,
   "balanceActual": 0,
