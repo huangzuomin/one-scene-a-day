@@ -1013,11 +1013,11 @@
    "year": "1990 · 南非",
    "tag": "政治转折",
    "potential": 8,
-   "status": "approved",
+   "status": "blocked",
    "recommend": "高",
    "pitch": "铁门开启的一瞬，阳光落在他举起的拳头上——27 年牢狱后第一次自由呼吸（补政治转折 candidate 仅 1 条的深度缺口，南非地域首条，Rule-508 光学家族）",
    "proposedDate": "2026-11-15",
-   "reason": null
+   "reason": "平台审核两提两拦（2026-12-09）：j01「视频可能不合规」＋j02「输入文本可能涉及第三方享有权利的内容」；去姓名化弱化无效，真人肖像权过滤，当前策略下不可拍；事件史实无误，仅此平台不可拍；待用户裁定是否放弃，人工可捞回"
   },
   {
    "topicId": "T071",
@@ -1255,6 +1255,12 @@
   }
  ],
  "creditDays": [
+  {
+   "date": "2026-12-09",
+   "generations": 2,
+   "creditEstimate": 180,
+   "note": "第58夜 T069 曼德拉走出监狱（政治转折）；j01 审核驳回＋j02 弱化重提，当日 2 次／估算 180 分；基线 2.0/15s；submit_once 两次提交；质量夜判定：触发条件 a 满足（recommend 高、potential 8）但直连 2.5 阻塞 88 天、W49 周报建议放弃 CLI 直连冲刺、改人工精选重制吸收器（须用户核对积分页确认余额后在聊天确认一次才执行，未确认），故走基线；配额 0/6 保持"
+  },
   {
    "date": "2026-12-08",
    "generations": 1,
@@ -1604,8 +1610,8 @@
   "priceSd20": 90,
   "priceSd25": 300,
   "cycleLabel": "2026-11-11 ~ 2026-12-11（账期）",
-  "cycleSubmissions": 14,
-  "cycleSpentEstimate": 1260,
+  "cycleSubmissions": 16,
+  "cycleSpentEstimate": 1440,
   "weekLabel": "2026-W49",
   "weekSpent": 450,
   "balanceActual": 0,
