@@ -1,6 +1,20 @@
 {
  "films": [
   {
+   "topicId": "T082",
+   "title": "淝水捷报传来，谢安继续下棋",
+   "event": "383年淝水之战捷报传至建康，谢安闻捷后淡淡一句「小儿辈破贼」，继续下棋",
+   "year": "383 · 建康",
+   "tag": "战争",
+   "usedDate": "2026-12-10",
+   "project": "2026-12-10-xiean-feishui",
+   "aiScore": 8.0,
+   "humanRating": null,
+   "humanResult": null,
+   "filmStatus": "film",
+   "resultText": null
+  },
+  {
    "topicId": "T068",
    "title": "汝窑开窑：天青色初现",
    "event": "北宋汝窑开窑",
@@ -1111,19 +1125,6 @@
    "reason": null
   },
   {
-   "topicId": "T082",
-   "title": "淝水捷报传来，谢安继续下棋",
-   "event": "383年淝水之战捷报传至建康，谢安闻捷后淡淡一句「小儿辈破贼」，继续下棋",
-   "year": "383 · 建康",
-   "tag": "战争",
-   "potential": 8,
-   "status": "approved",
-   "recommend": "高",
-   "pitch": "前线捷报传来，他只淡淡一句「小儿辈破贼」，继续落子——一局棋里装下整个东晋的命运（补战争 candidate 深度缺口，静观能量族强验证）",
-   "proposedDate": "2026-11-29",
-   "reason": null
-  },
-  {
    "topicId": "T083",
    "title": "孔子在杏坛讲学",
    "event": "孔子晚年于杏坛设教，弟子环坐听讲",
@@ -1255,6 +1256,12 @@
   }
  ],
  "creditDays": [
+  {
+   "date": "2026-12-10",
+   "generations": 1,
+   "creditEstimate": 90,
+   "note": "第59夜 T082 淝水捷报传来，谢安继续下棋（战争）；基线 2.0/15s；submit_once 提交；质量夜判定：触发条件 a 满足（recommend 高、potential 8），但直连 2.5 阻塞 89 天（日志口径）、W49 周报建议放弃 CLI 直连冲刺、改人工精选重制吸收器（须用户核对积分页确认余额≥300／≥600 后在聊天确认一次才执行，未确认），故走基线；冲刺窗口 12-06~12-10 今日最后一天；配额 0"
+  },
   {
    "date": "2026-12-09",
    "generations": 2,
@@ -1610,8 +1617,8 @@
   "priceSd20": 90,
   "priceSd25": 300,
   "cycleLabel": "2026-11-11 ~ 2026-12-11（账期）",
-  "cycleSubmissions": 16,
-  "cycleSpentEstimate": 1440,
+  "cycleSubmissions": 17,
+  "cycleSpentEstimate": 1530,
   "weekLabel": "2026-W49",
   "weekSpent": 450,
   "balanceActual": 0,

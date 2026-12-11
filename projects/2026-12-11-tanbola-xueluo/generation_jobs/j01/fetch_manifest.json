@@ -1,0 +1,13 @@
+{
+  "job_id": "j01",
+  "thread_id": "skill_17d1437b-3a33-42d1-90d0-a7fab9a72806",
+  "run_id": "skill_fff480dd-b9fc-403a-9f4c-21d0aa118b63",
+  "video_url": "https://v26-xyq-video.jianying.com/1926f6d6c2ed1c70a6cd51411376fb00/6c094327/video/n/everphoto-jianying-assets/ooBUEa6GSDmR9aAIAfFvBzWAAO4AfCsNEjfsbE/?a=795647&ch=0&cr=0&dr=0&cd=0%7C0%7C0%7C0&br=3148&bt=3148&cs=0&ds=3&ft=TLtriUeR_yygZmo0PvyYs~kVQ9w6x&mime_type=video_mp4&qs=13&rc=M3k6bXE5cjd5ZjczNDlmM0BpM3k6bXE5cjd5ZjczNDlmM0BxbF5lMmRrXmFhLS1kNGFzYSNxbF5lMmRrXmFhLS1kNGFzcw%3D%3D&btag=80000e00010000&dy_q=1796994328&l=20261211210106AA68E66706AA591030ED&download=true&filename=v0dc76g10004dcdva4nog65nhja7ovt0.mp4",
+  "local_path": "generation_jobs/j01/video_01.mp4",
+  "project_video": "video.mp4",
+  "download_time": "2026-12-11T13:06+08:00",
+  "polls": 10,
+  "download_note": "download_results.py 首下截断（3.87MB/221 帧，ffmpeg 解码报错）；curl 重下完整 6.09MB/472 帧，sha256 b63d5834…，已替换 video_01.mp4 与项目根 video.mp4。",
+  "size_bytes": 6086811,
+  "sha256": "b63d5834a28ad0bb7b256c5e0332af6d3e91f48e3310a2d14e752e8894383dad"
+}

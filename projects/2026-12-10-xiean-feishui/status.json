@@ -63,6 +63,11 @@
    "time": "2026-12-10T21:20+08:00",
    "step": "step11/12",
    "note": "收尾完成：review/index.html 已插第 59 夜卡片；gen_site 53 夜重生，gen_publish 2026-12-10 包已生成；明晚预告：T081 坦博拉：无夏之年的血红落日（灾难·高，potential 8）/ T065 北宋点茶：茶筅上的一朵白花（日常·中，potential 7）——12-11 七日窗含探索发现/营造/文明交汇/科技/艺术/政治转折/战争，approved 池窗内可拍 7 条（灾难 12-11 解锁，上次 T070 培雷 12-03 已出窗）"
+  },
+  {
+   "time": "2026-12-10T21:22+08:00",
+   "step": "step12",
+   "note": "发布完成：gen_site 53 夜重生、gen_publish 2026-12-10 包已生成、gitpush_api 推送 0a2a6c3d（43 个文件变更，含 snapshot-payload.json）"
   }
  ],
  "status": "evaluated"
