@@ -1,0 +1,12 @@
+{
+  "url": "https://v26-xyq-video.jianying.com/9dff1d8a9bfa2e6f5116fc6100f03f9a/6c0a94d4/video/n/everphoto-jianying-assets/oMEQG0BrZAEVriydx4gKEIxEu2RJ5gAA1iAva/?a=795647&ch=0&cr=0&dr=0&cd=0%7C0%7C0%7C0&br=4279&bt=4279&cs=0&ds=3&ft=TLtriUeR_yygZmo0POuqe~kVQ9w6x&mime_type=video_mp4&qs=13&rc=anJsbGw5cmhuZjczNDlmM0BpanJsbGw5cmhuZjczNDlmM0BeLmpwMmRrYWJhLS1kNC9zYSNeLmpwMmRrYWJhLS1kNC9zcw%3D%3D&btag=80000e00010000&dy_q=1797080773&l=20261212205942FBAA513D24CD23C5B06B&download=true&filename=v02c76g10004dcekdenog65isimi1oag.mp4",
+  "local_path": "projects/2026-12-12-eratosthenes-earth/video.mp4",
+  "job_video": "projects/2026-12-12-eratosthenes-earth/generation_jobs/j01/video_01.mp4",
+  "size_bytes": 8272903,
+  "duration_s": 15.104,
+  "width": 1280,
+  "height": 720,
+  "frames": 361,
+  "sha256": "ed69e641528ec42c7f8d2bc59855ff05f0054f84de25d7d1af8cdf49d0ed3556",
+  "model": "seedance2.0_fast_vision"
+}
