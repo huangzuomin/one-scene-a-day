@@ -1,0 +1,11 @@
+{
+  "job_id": "j02",
+  "local_path": "projects/2026-12-13-beisong-diancha/generation_jobs/j02/video_01.mp4",
+  "bytes": 5955783,
+  "sha256": "462cfb641605f7d4a4968b3bc75263e002e340b0815cd9fb2108c66cbf895d0c",
+  "duration_s": 15.104,
+  "width": 1280,
+  "height": 720,
+  "frames": 361,
+  "adopted": true
+}

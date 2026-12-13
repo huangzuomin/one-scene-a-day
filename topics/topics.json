@@ -1042,11 +1042,13 @@
       "tag": "日常",
       "potential": 7,
       "risk_note": "点茶流程与茶筅形制载于宋徽宗《大观茶论》（A）；具体点茶人为合理推断（B）；茶汤纹理只作抽象水纹，不构成可读文字（Rule-505 文字载体自检）；宋代茶器形制分镜自检",
-      "status": "approved",
+      "status": "used",
       "source": "ai_weekly",
       "proposed_date": "2026-11-08",
       "recommend": "中",
-      "pitch": "茶筅搅动，茶汤表面浮现一朵白花——《大观茶论》可考，补日常 candidate＝0 的空白，Rule-508 物质现象家族候选"
+      "pitch": "茶筅搅动，茶汤表面浮现一朵白花——《大观茶论》可考，补日常 candidate＝0 的空白，Rule-508 物质现象家族候选",
+      "used_date": "2026-12-13",
+      "project": "projects/2026-12-13-beisong-diancha"
     },
     {
       "id": "T066",
