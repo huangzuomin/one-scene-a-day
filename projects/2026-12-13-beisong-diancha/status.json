@@ -65,6 +65,11 @@
       "time": "2026-12-13T21:15+08:00",
       "step": "step11",
       "note": "收尾：review/index.html 已插第 62 夜卡片；gen_site 56 夜重生（第 62 夜 hero?v=5942d2fc）；gen_publish 2026-12-13 包已生成；明晚预告：T066 老子出函谷关（思想·中，potential 7）/ T076 万神殿穹顶的正午光柱（营造·中，potential 7）——12-14 七日窗含科技/艺术/政治转折/战争/灾难/探索发现/日常，approved 池窗内可拍 6 条。"
+    },
+    {
+      "time": "2026-12-13T21:20+08:00",
+      "step": "step12",
+      "note": "发布完成，gitpush_api 推送 e482eed2（远端 main d30c08f0→e482eed2，63 文件，密钥与 tools/ 未入库）；gen_publish 包已生成，待人工经视频号助手上传。"
     }
   ]
 }
