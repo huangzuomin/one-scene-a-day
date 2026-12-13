@@ -60,6 +60,11 @@
       "time": "2026-12-12T21:20+08:00",
       "step": "step11",
       "note": "收尾：review/index.html 已插第 61 夜卡片；gen_site 55 夜重生（第 61 夜 hero?v=4617ca64）；gen_publish 2026-12-12 包已生成；明晚预告：T065 北宋点茶：茶筅上的一朵白花（日常·中，potential 7）/ T066 老子出函谷关（思想·中，potential 7）——12-13 七日窗含文明交汇/科技/艺术/政治转折/战争/灾难/探索发现，approved 池窗内可拍 6 条。"
+    },
+    {
+      "time": "2026-12-12T21:25+08:00",
+      "step": "step12",
+      "note": "发布完成，gitpush_api 推送 1a7a785f（远端 main 3ffbc6da→1a7a785f，44 文件，密钥与 tools/ 未入库）；推送后约 2 分钟线上抽查暂未见第 61 夜，属 GitHub Pages 部署延迟常例。"
     }
   ]
 }

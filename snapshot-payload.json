@@ -1,6 +1,34 @@
 {
  "films": [
   {
+   "topicId": "T071",
+   "title": "埃拉托色尼测量地球",
+   "event": "约公元前240年夏至，埃拉托色尼以塞尼井中阳光与亚历山大城影子测出地球周长",
+   "year": "约前240年 · 亚历山大",
+   "tag": "探索发现",
+   "usedDate": "2026-12-12",
+   "project": "2026-12-12-eratosthenes-earth",
+   "aiScore": 8.75,
+   "humanRating": null,
+   "humanResult": null,
+   "filmStatus": "film",
+   "resultText": null
+  },
+  {
+   "topicId": "T081",
+   "title": "坦博拉：无夏之年的血红落日",
+   "event": "1815年4月坦博拉火山大爆发，火山灰遮天蔽日，次年全球「无夏之年」",
+   "year": "1815 · 印度尼西亚",
+   "tag": "灾难",
+   "usedDate": "2026-12-11",
+   "project": "2026-12-11-tanbola-xueluo",
+   "aiScore": 8.63,
+   "humanRating": null,
+   "humanResult": null,
+   "filmStatus": "film",
+   "resultText": null
+  },
+  {
    "topicId": "T082",
    "title": "淝水捷报传来，谢安继续下棋",
    "event": "383年淝水之战捷报传至建康，谢安闻捷后淡淡一句「小儿辈破贼」，继续下棋",
@@ -1034,19 +1062,6 @@
    "reason": "平台审核两提两拦（2026-12-09）：j01「视频可能不合规」＋j02「输入文本可能涉及第三方享有权利的内容」；去姓名化弱化无效，真人肖像权过滤，当前策略下不可拍；事件史实无误，仅此平台不可拍；待用户裁定是否放弃，人工可捞回"
   },
   {
-   "topicId": "T071",
-   "title": "埃拉托色尼测量地球",
-   "event": "约公元前240年夏至，埃拉托色尼以塞尼井中阳光与亚历山大城影子测出地球周长",
-   "year": "约前240年 · 亚历山大",
-   "tag": "探索发现",
-   "potential": 7,
-   "status": "approved",
-   "recommend": "中",
-   "pitch": "夏至正午，阳光直落井底的一瞬，他以一根影子量出了地球——几何即转折（Rule-508 光学家族）",
-   "proposedDate": "2026-11-15",
-   "reason": null
-  },
-  {
    "topicId": "T076",
    "title": "万神殿穹顶的正午光柱",
    "event": "哈德良重建的万神殿落成（约118-125年），阳光穿过穹顶圆孔",
@@ -1109,19 +1124,6 @@
    "recommend": "中",
    "pitch": "竹帘揭起的一瞬，第一张纸在阳光下透出纤维的光——书写从此不再昂贵（补科技 candidate 仅 1 条的缺口，Rule-508 光学家族；与 T055 纸术西传不同事件）",
    "proposedDate": "2026-11-22",
-   "reason": null
-  },
-  {
-   "topicId": "T081",
-   "title": "坦博拉：无夏之年的血红落日",
-   "event": "1815年4月坦博拉火山大爆发，火山灰遮天蔽日，次年全球「无夏之年」",
-   "year": "1815 · 印度尼西亚",
-   "tag": "灾难",
-   "potential": 8,
-   "status": "approved",
-   "recommend": "高",
-   "pitch": "1815 年火山灰遮天，一名船员在甲板上仰望血红色的太阳——补灾难 used 仅 2 部的全系列最少缺口，Rule-509 冷暖对撞变体",
-   "proposedDate": "2026-11-29",
    "reason": null
   },
   {
@@ -1256,6 +1258,18 @@
   }
  ],
  "creditDays": [
+  {
+   "date": "2026-12-12",
+   "generations": 1,
+   "creditEstimate": 90,
+   "note": "第61夜 T071 埃拉托色尼测量地球（探索发现）；基线 2.0/15s；submit_once 一次提交；质量夜判定：触发条件 a 不满足（recommend 中、potential 7，非新标签首作），走基线；配额 0/6 保持；账期 2026-12-11 ~ 2027-01-11，冲刺窗口 2027-01-06~01-10"
+  },
+  {
+   "date": "2026-12-11",
+   "generations": 1,
+   "creditEstimate": 90,
+   "note": "第60夜 T081 坦博拉血红落日（灾难）；基线 2.0/15s；submit_once 一次提交；质量夜判定：触发条件 a 满足（recommend 高、potential 8），但直连 2.5 阻塞 90 天（日志口径）、W49 周报建议放弃 CLI 直连冲刺、改人工精选重制吸收器（须用户核对积分页确认余额后在聊天确认一次才执行，未确认），故走基线；新账期首夜（2026-12-11 ~ 2027-01-11），配额 0/6 重置"
+  },
   {
    "date": "2026-12-10",
    "generations": 1,
@@ -1616,15 +1630,15 @@
   "dailyGift": 66,
   "priceSd20": 90,
   "priceSd25": 300,
-  "cycleLabel": "2026-11-11 ~ 2026-12-11（账期）",
-  "cycleSubmissions": 17,
-  "cycleSpentEstimate": 1530,
+  "cycleLabel": "2026-12-11 ~ 2027-01-11（账期）",
+  "cycleSubmissions": 2,
+  "cycleSpentEstimate": 180,
   "weekLabel": "2026-W49",
   "weekSpent": 450,
   "balanceActual": 0,
   "quotaUsed": 0,
   "quotaTotal": 6
  },
- "sourceUpdated": "2026-12-06",
+ "sourceUpdated": "2026-12-12",
  "latestInsight": "2026-W49"
 }
