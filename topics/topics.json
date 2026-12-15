@@ -1220,11 +1220,13 @@
       "tag": "营造",
       "potential": 7,
       "risk_note": "事件 A 级（万神殿为哈德良约118-125年重建，穹顶直径43.3米、圆孔8.2米）；单主角（工匠仰望）+穹顶内单空间+一转折（正午光柱落下）；光柱为 Rule-508 光学家族；建议模板A静观",
-      "status": "approved",
+      "status": "used",
       "source": "ai_weekly",
       "proposed_date": "2026-11-22",
       "recommend": "中",
-      "pitch": "正午，阳光穿过穹顶圆孔落在地面——罗马最大的穹顶在光中一次显现（补营造 candidate 仅 1 条的缺口，Rule-508 光学家族）"
+      "pitch": "正午，阳光穿过穹顶圆孔落在地面——罗马最大的穹顶在光中一次显现（补营造 candidate 仅 1 条的缺口，Rule-508 光学家族）",
+      "used_date": "2026-12-15",
+      "used_project": "2026-12-15-wanshendian-guangzhu"
     },
     {
       "id": "T077",
