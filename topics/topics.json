@@ -1278,11 +1278,13 @@
       "tag": "科技",
       "potential": 7,
       "risk_note": "事件 A 级（《后汉书·蔡伦传》载元兴元年造纸）；单主角（蔡伦）+造纸坊单空间+一转折（揭帘→纸透光）；与 T055 撒马尔罕纸术西传（751年，blocked-stale）为不同事件（发明 vs 西传）；建议模板A静观",
-      "status": "approved",
+      "status": "used",
       "source": "ai_weekly",
       "proposed_date": "2026-11-22",
       "recommend": "中",
-      "pitch": "竹帘揭起的一瞬，第一张纸在阳光下透出纤维的光——书写从此不再昂贵（补科技 candidate 仅 1 条的缺口，Rule-508 光学家族；与 T055 纸术西传不同事件）"
+      "pitch": "竹帘揭起的一瞬，第一张纸在阳光下透出纤维的光——书写从此不再昂贵（补科技 candidate 仅 1 条的缺口，Rule-508 光学家族；与 T055 纸术西传不同事件）",
+      "used_date": "2026-12-16",
+      "project": "projects/2026-12-16-cailun-zaozhi"
     },
     {
       "id": "T081",
