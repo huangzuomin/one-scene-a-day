@@ -1,6 +1,6 @@
 {
   "schema": "topics/1",
-  "updated": "2026-12-14",
+  "updated": "2026-12-18",
   "note": "选题池唯一事实源。状态机：candidate(待审) → approved(可批拍) → used(已拍)；旁路 rejected(否决，事件永不复提) / blocked(冻结)。治理规则见 PIPELINE.md §6。",
   "topics": [
     {
@@ -1400,11 +1400,13 @@
       "tag": "文明交汇",
       "potential": 7,
       "risk_note": "事件 A 级（鉴真六次东渡、753 年成功抵日为史料）；单主角（鉴真）+船头单空间+一转折（海风拂面→远处海岸线显现）；失明僧人以听觉与触觉感知抵达，静观能量族；建议模板A静观",
-      "status": "approved",
+      "status": "used",
       "source": "ai_weekly",
       "proposed_date": "2026-11-29",
       "recommend": "中",
-      "pitch": "六次东渡终成行，盲眼的老僧在船头听见海浪拍岸——文明交汇的静帧（补文明交汇 candidate 深度缺口）"
+      "pitch": "六次东渡终成行，盲眼的老僧在船头听见海浪拍岸——文明交汇的静帧（补文明交汇 candidate 深度缺口）",
+      "used_date": "2026-12-18",
+      "used_project": "projects/2026-12-18-jianzhen-dongdu"
     },
     {
       "id": "T089",
