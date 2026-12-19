@@ -1,6 +1,90 @@
 {
  "films": [
   {
+   "topicId": "T088",
+   "title": "鉴真东渡：盲僧望海",
+   "event": "753年鉴真第六次东渡成功，抵达日本，时已双目失明",
+   "year": "753 · 扬州—日本",
+   "tag": "文明交汇",
+   "usedDate": "2026-12-18",
+   "project": "2026-12-18-jianzhen-dongdu",
+   "aiScore": 8.75,
+   "humanRating": null,
+   "humanResult": null,
+   "filmStatus": "film",
+   "resultText": null
+  },
+  {
+   "topicId": "T078",
+   "title": "景德镇：青花的第一笔",
+   "event": "元代景德镇窑工以钴蓝在白瓷坯上落下第一笔青花",
+   "year": "元代 · 中国",
+   "tag": "艺术",
+   "usedDate": "2026-12-17",
+   "project": "2026-12-17-qinghua-first-stroke",
+   "aiScore": 8.5,
+   "humanRating": null,
+   "humanResult": null,
+   "filmStatus": "film",
+   "resultText": null
+  },
+  {
+   "topicId": "T080",
+   "title": "蔡伦造纸：第一张纸揭起",
+   "event": "105年蔡伦以树皮、麻头、破布、渔网造纸，揭起第一张纸",
+   "year": "105年 · 中国",
+   "tag": "科技",
+   "usedDate": "2026-12-16",
+   "project": "2026-12-16-cailun-zaozhi",
+   "aiScore": 8.5,
+   "humanRating": null,
+   "humanResult": null,
+   "filmStatus": "film",
+   "resultText": null
+  },
+  {
+   "topicId": "T076",
+   "title": "万神殿穹顶的正午光柱",
+   "event": "哈德良重建的万神殿落成（约118-125年），阳光穿过穹顶圆孔",
+   "year": "约125年 · 罗马",
+   "tag": "营造",
+   "usedDate": "2026-12-15",
+   "project": "2026-12-15-wanshendian-guangzhu",
+   "aiScore": 8.75,
+   "humanRating": null,
+   "humanResult": null,
+   "filmStatus": "film",
+   "resultText": null
+  },
+  {
+   "topicId": "T066",
+   "title": "老子出函谷关",
+   "event": "老子西出函谷关著《道德经》",
+   "year": "约前6世纪 · 函谷关",
+   "tag": "思想",
+   "usedDate": "2026-12-14",
+   "project": "2026-12-14-laozi-hanguguan",
+   "aiScore": 8.5,
+   "humanRating": null,
+   "humanResult": null,
+   "filmStatus": "film",
+   "resultText": null
+  },
+  {
+   "topicId": "T065",
+   "title": "北宋点茶：茶筅上的一朵白花",
+   "event": "北宋点茶",
+   "year": "北宋 · 汴京",
+   "tag": "日常",
+   "usedDate": "2026-12-13",
+   "project": "2026-12-13-beisong-diancha",
+   "aiScore": 8.63,
+   "humanRating": null,
+   "humanResult": null,
+   "filmStatus": "film",
+   "resultText": null
+  },
+  {
    "topicId": "T071",
    "title": "埃拉托色尼测量地球",
    "event": "约公元前240年夏至，埃拉托色尼以塞尼井中阳光与亚历山大城影子测出地球周长",
@@ -1023,32 +1107,6 @@
    "reason": "stale"
   },
   {
-   "topicId": "T065",
-   "title": "北宋点茶：茶筅上的一朵白花",
-   "event": "北宋点茶",
-   "year": "北宋 · 汴京",
-   "tag": "日常",
-   "potential": 7,
-   "status": "approved",
-   "recommend": "中",
-   "pitch": "茶筅搅动，茶汤表面浮现一朵白花——《大观茶论》可考，补日常 candidate＝0 的空白，Rule-508 物质现象家族候选",
-   "proposedDate": "2026-11-08",
-   "reason": null
-  },
-  {
-   "topicId": "T066",
-   "title": "老子出函谷关",
-   "event": "老子西出函谷关著《道德经》",
-   "year": "约前6世纪 · 函谷关",
-   "tag": "思想",
-   "potential": 7,
-   "status": "approved",
-   "recommend": "中",
-   "pitch": "青牛出关、紫气东来，竹简在关门前展开——《史记》可考，补思想候选仅 1 条的深度缺口",
-   "proposedDate": "2026-11-08",
-   "reason": null
-  },
-  {
    "topicId": "T069",
    "title": "曼德拉走出监狱",
    "event": "1990年2月11日曼德拉在维克托·韦斯特监狱服刑27年后获释，走出监狱大门",
@@ -1060,19 +1118,6 @@
    "pitch": "铁门开启的一瞬，阳光落在他举起的拳头上——27 年牢狱后第一次自由呼吸（补政治转折 candidate 仅 1 条的深度缺口，南非地域首条，Rule-508 光学家族）",
    "proposedDate": "2026-11-15",
    "reason": "平台审核两提两拦（2026-12-09）：j01「视频可能不合规」＋j02「输入文本可能涉及第三方享有权利的内容」；去姓名化弱化无效，真人肖像权过滤，当前策略下不可拍；事件史实无误，仅此平台不可拍；待用户裁定是否放弃，人工可捞回"
-  },
-  {
-   "topicId": "T076",
-   "title": "万神殿穹顶的正午光柱",
-   "event": "哈德良重建的万神殿落成（约118-125年），阳光穿过穹顶圆孔",
-   "year": "约125年 · 罗马",
-   "tag": "营造",
-   "potential": 7,
-   "status": "approved",
-   "recommend": "中",
-   "pitch": "正午，阳光穿过穹顶圆孔落在地面——罗马最大的穹顶在光中一次显现（补营造 candidate 仅 1 条的缺口，Rule-508 光学家族）",
-   "proposedDate": "2026-11-22",
-   "reason": null
   },
   {
    "topicId": "T077",
@@ -1088,19 +1133,6 @@
    "reason": null
   },
   {
-   "topicId": "T078",
-   "title": "景德镇：青花的第一笔",
-   "event": "元代景德镇窑工以钴蓝在白瓷坯上落下第一笔青花",
-   "year": "元代 · 中国",
-   "tag": "艺术",
-   "potential": 7,
-   "status": "approved",
-   "recommend": "中",
-   "pitch": "钴蓝落笔的一瞬，白瓷坯上开出第一朵青花——中国瓷器的蓝色从此有了名字（补艺术 candidate 仅 1 条的缺口，Rule-508 物质现象，无名作指向）",
-   "proposedDate": "2026-11-22",
-   "reason": null
-  },
-  {
    "topicId": "T079",
    "title": "威尼斯：黎明的第一桨",
    "event": "威尼斯贡多拉船夫黎明划出第一桨",
@@ -1110,19 +1142,6 @@
    "status": "approved",
    "recommend": "中",
    "pitch": "黎明，船夫划出第一桨，水面碎金一漾——整座水城在桨声中醒来（补日常 candidate 仅 1 条的缺口，威尼斯地域首条，Rule-508 光学家族）",
-   "proposedDate": "2026-11-22",
-   "reason": null
-  },
-  {
-   "topicId": "T080",
-   "title": "蔡伦造纸：第一张纸揭起",
-   "event": "105年蔡伦以树皮、麻头、破布、渔网造纸，揭起第一张纸",
-   "year": "105年 · 中国",
-   "tag": "科技",
-   "potential": 7,
-   "status": "approved",
-   "recommend": "中",
-   "pitch": "竹帘揭起的一瞬，第一张纸在阳光下透出纤维的光——书写从此不再昂贵（补科技 candidate 仅 1 条的缺口，Rule-508 光学家族；与 T055 纸术西传不同事件）",
    "proposedDate": "2026-11-22",
    "reason": null
   },
@@ -1175,19 +1194,6 @@
    "status": "approved",
    "recommend": "中",
    "pitch": "暮色里第一盏灯笼亮起，整条街次第亮灯——汴京的夜在这一瞬醒来（补日常 candidate 深度缺口，Rule-509 变体）",
-   "proposedDate": "2026-11-29",
-   "reason": null
-  },
-  {
-   "topicId": "T088",
-   "title": "鉴真东渡：盲僧望海",
-   "event": "753年鉴真第六次东渡成功，抵达日本，时已双目失明",
-   "year": "753 · 扬州—日本",
-   "tag": "文明交汇",
-   "potential": 7,
-   "status": "approved",
-   "recommend": "中",
-   "pitch": "六次东渡终成行，盲眼的老僧在船头听见海浪拍岸——文明交汇的静帧（补文明交汇 candidate 深度缺口）",
    "proposedDate": "2026-11-29",
    "reason": null
   },
@@ -1255,9 +1261,97 @@
    "pitch": "1543 年病榻前，他把最后一页手稿交给友人，日心说的星图在烛光中一次显现——补思想 candidate 深度缺口，Rule-508 光学家族",
    "proposedDate": "2026-12-06",
    "reason": null
+  },
+  {
+   "topicId": "T094",
+   "title": "商鞅徙木：南门的那根木头",
+   "event": "公元前356年前后，商鞅变法前在秦都栎阳南门立木悬赏，徙木至北门者得金，以立信于民",
+   "year": "约公元前356年 · 秦都栎阳",
+   "tag": "政治转折",
+   "potential": 8,
+   "status": "candidate",
+   "recommend": "高",
+   "pitch": "变法令未下，先立一根木头——扛木者走进城门洞，长影拖过石板，围观的人群第一次安静下来（补政治转折 approved/candidate 双零缺口，Rule-508 影子物质现象）",
+   "proposedDate": "2026-12-13",
+   "reason": null
+  },
+  {
+   "topicId": "T095",
+   "title": "敦刻尔克：小船驶向海滩",
+   "event": "1940年5-6月敦刻尔克大撤退中，英国民用小船船队横渡海峡接运被困士兵",
+   "year": "1940年 · 英吉利海峡",
+   "tag": "战争",
+   "potential": 7,
+   "status": "candidate",
+   "recommend": "中",
+   "pitch": "一艘渔船在晨雾里驶向海滩，雾裂开的一瞬，沙滩上站满等待的人影——战争里最安静的一次抵达（补战争 approved/candidate 双零缺口）",
+   "proposedDate": "2026-12-13",
+   "reason": null
+  },
+  {
+   "topicId": "T096",
+   "title": "诸葛亮写《出师表》的夜晚",
+   "event": "227年诸葛亮北伐前上《出师表》，表文成于成都丞相府灯下",
+   "year": "227年 · 成都",
+   "tag": "政治转折",
+   "potential": 7,
+   "status": "candidate",
+   "recommend": "中",
+   "pitch": "北伐前夜，他在灯下写完最后一行，搁笔望向北方——一封表文把整个王朝的命运压在一张纸上（补政治转折深度，Rule-508 光学家族）",
+   "proposedDate": "2026-12-13",
+   "reason": null
+  },
+  {
+   "topicId": "T097",
+   "title": "巨鹿：破釜沉舟的那一夜",
+   "event": "公元前207年巨鹿之战前，项羽下令破釜沉舟、只带三日粮，楚军渡河决战",
+   "year": "公元前207年 · 巨鹿",
+   "tag": "战争",
+   "potential": 8,
+   "status": "candidate",
+   "recommend": "高",
+   "pitch": "凿子落下，船身一点点沉进河里，月光在水面碎开——退路沉没的这一夜，胜负已经写好（补战争双零缺口，Rule-508 物质现象）",
+   "proposedDate": "2026-12-13",
+   "reason": null
   }
  ],
  "creditDays": [
+  {
+   "date": "2026-12-18",
+   "generations": 1,
+   "creditEstimate": 90,
+   "note": "第67夜 T088 鉴真东渡：盲僧望海（文明交汇）基线 2.0/15s 一次提交，90 分；账期累计 10 次／900 分，配额 0/6 保持"
+  },
+  {
+   "date": "2026-12-17",
+   "generations": 1,
+   "creditEstimate": 90,
+   "note": "第66夜 T078 景德镇：青花的第一笔（艺术）基线 2.0/15s 一次提交，90 分；账期累计 9 次／810 分，配额 0/6 保持"
+  },
+  {
+   "date": "2026-12-16",
+   "generations": 1,
+   "creditEstimate": 90,
+   "note": "第65夜 T080 蔡伦造纸（科技）基线 2.0/15s 一次提交，90 分；账期累计 8 次／720 分，配额 0/6 保持"
+  },
+  {
+   "date": "2026-12-15",
+   "generations": 1,
+   "creditEstimate": 90,
+   "note": "第64夜 T076 万神殿穹顶的正午光柱（营造）基线 2.0/15s 一次提交，90 分（2026-12-18 补记明细，账期累计口径原已含）"
+  },
+  {
+   "date": "2026-12-14",
+   "generations": 2,
+   "creditEstimate": 180,
+   "note": "第63夜 T066 老子出函谷关（思想）；j01 城齿+牌匾伪字+光束自竹简射出触发重拍 j02，基线 2.0/15s 两次共 180 分，当日额度 2/2 用满；新账期累计 6 次／540 分，配额 0/6 保持"
+  },
+  {
+   "date": "2026-12-13",
+   "generations": 2,
+   "creditEstimate": null,
+   "note": "第62夜 T065 j01 茶沫成咖啡拉花心形（时代扣分）触发重拍 j02，基线 2.0/15s 两次共 180 分，当日额度 2/2 用满；新账期累计 4 次／360 分，配额 0/6 保持"
+  },
   {
    "date": "2026-12-12",
    "generations": 1,
@@ -1285,7 +1379,7 @@
   {
    "date": "2026-12-08",
    "generations": 1,
-   "creditEstimate": null,
+   "creditEstimate": 90,
    "note": "第57夜 T068 基线 2.0/15s 一次提交（待轮询确认）"
   },
   {
@@ -1631,14 +1725,14 @@
   "priceSd20": 90,
   "priceSd25": 300,
   "cycleLabel": "2026-12-11 ~ 2027-01-11（账期）",
-  "cycleSubmissions": 2,
-  "cycleSpentEstimate": 180,
-  "weekLabel": "2026-W49",
-  "weekSpent": 450,
+  "cycleSubmissions": 10,
+  "cycleSpentEstimate": 900,
+  "weekLabel": "2026-W50",
+  "weekSpent": 720,
   "balanceActual": 0,
   "quotaUsed": 0,
   "quotaTotal": 6
  },
- "sourceUpdated": "2026-12-12",
- "latestInsight": "2026-W49"
+ "sourceUpdated": "2026-12-18",
+ "latestInsight": "2026-W50"
 }
