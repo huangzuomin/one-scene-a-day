@@ -1,6 +1,6 @@
 {
   "schema": "topics/1",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "note": "选题池唯一事实源。状态机：candidate(待审) → approved(可批拍) → used(已拍)；旁路 rejected(否决，事件永不复提) / blocked(冻结)。治理规则见 PIPELINE.md §6。",
   "topics": [
     {
@@ -1266,11 +1266,13 @@
       "tag": "日常",
       "potential": 7,
       "risk_note": "事件 B 级（贡多拉为威尼斯传统船型，11世纪见载）；单主角（船夫）+运河单空间+一转折（落桨→水面碎金）；威尼斯地域首条；建议模板A静观",
-      "status": "approved",
+      "status": "used",
       "source": "ai_weekly",
       "proposed_date": "2026-11-22",
       "recommend": "中",
-      "pitch": "黎明，船夫划出第一桨，水面碎金一漾——整座水城在桨声中醒来（补日常 candidate 仅 1 条的缺口，威尼斯地域首条，Rule-508 光学家族）"
+      "pitch": "黎明，船夫划出第一桨，水面碎金一漾——整座水城在桨声中醒来（补日常 candidate 仅 1 条的缺口，威尼斯地域首条，Rule-508 光学家族）",
+      "used_date": "2026-12-21",
+      "used_project": "projects/2026-12-21-venice-first-oar"
     },
     {
       "id": "T080",
