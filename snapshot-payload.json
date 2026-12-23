@@ -1,6 +1,34 @@
 {
  "films": [
   {
+   "topicId": "T077",
+   "title": "笛卡尔的炉边之夜",
+   "event": "1619年11月10日夜，笛卡尔在乌尔姆附近炉边沉思，'我思故我在'成形",
+   "year": "1619年 · 德国",
+   "tag": "思想",
+   "usedDate": "2026-12-22",
+   "project": "2026-12-22-descartes-stove-night",
+   "aiScore": 8.63,
+   "humanRating": null,
+   "humanResult": null,
+   "filmStatus": "film",
+   "resultText": null
+  },
+  {
+   "topicId": "T079",
+   "title": "威尼斯：黎明的第一桨",
+   "event": "威尼斯贡多拉船夫黎明划出第一桨",
+   "year": "威尼斯",
+   "tag": "日常",
+   "usedDate": "2026-12-21",
+   "project": "2026-12-21-venice-first-oar",
+   "aiScore": 8.75,
+   "humanRating": null,
+   "humanResult": null,
+   "filmStatus": "film",
+   "resultText": null
+  },
+  {
    "topicId": "T088",
    "title": "鉴真东渡：盲僧望海",
    "event": "753年鉴真第六次东渡成功，抵达日本，时已双目失明",
@@ -1120,32 +1148,6 @@
    "reason": "平台审核两提两拦（2026-12-09）：j01「视频可能不合规」＋j02「输入文本可能涉及第三方享有权利的内容」；去姓名化弱化无效，真人肖像权过滤，当前策略下不可拍；事件史实无误，仅此平台不可拍；待用户裁定是否放弃，人工可捞回"
   },
   {
-   "topicId": "T077",
-   "title": "笛卡尔的炉边之夜",
-   "event": "1619年11月10日夜，笛卡尔在乌尔姆附近炉边沉思，'我思故我在'成形",
-   "year": "1619年 · 德国",
-   "tag": "思想",
-   "potential": 7,
-   "status": "approved",
-   "recommend": "中",
-   "pitch": "1619年冬夜，炉边的沉思者睁开眼——「我思，故我在」在火焰中成形（补思想 candidate 仅 1 条的缺口，德国地域首条，Rule-509 变体）",
-   "proposedDate": "2026-11-22",
-   "reason": null
-  },
-  {
-   "topicId": "T079",
-   "title": "威尼斯：黎明的第一桨",
-   "event": "威尼斯贡多拉船夫黎明划出第一桨",
-   "year": "威尼斯",
-   "tag": "日常",
-   "potential": 7,
-   "status": "approved",
-   "recommend": "中",
-   "pitch": "黎明，船夫划出第一桨，水面碎金一漾——整座水城在桨声中醒来（补日常 candidate 仅 1 条的缺口，威尼斯地域首条，Rule-508 光学家族）",
-   "proposedDate": "2026-11-22",
-   "reason": null
-  },
-  {
    "topicId": "T083",
    "title": "孔子在杏坛讲学",
    "event": "孔子晚年于杏坛设教，弟子环坐听讲",
@@ -1313,9 +1315,86 @@
    "pitch": "凿子落下，船身一点点沉进河里，月光在水面碎开——退路沉没的这一夜，胜负已经写好（补战争双零缺口，Rule-508 物质现象）",
    "proposedDate": "2026-12-13",
    "reason": null
+  },
+  {
+   "topicId": "T098",
+   "title": "伦敦大火：普丁巷的第一簇火苗",
+   "event": "1666年9月2日凌晨，伦敦普丁巷法里诺面包房起火，火势蔓延成伦敦大火",
+   "year": "1666 · 伦敦",
+   "tag": "灾难",
+   "potential": 8,
+   "status": "candidate",
+   "recommend": "高",
+   "pitch": "1666 年深夜面包房火星落在柴堆上，守夜人提灯推门的一瞬，火光照亮整条木巷（补灾难 candidate 深度，Rule-509 冷暖对撞）",
+   "proposedDate": "2026-12-20",
+   "reason": null
+  },
+  {
+   "topicId": "T099",
+   "title": "麦哲伦海峡的出口",
+   "event": "1520年11月，麦哲伦船队穿越南美洲南端海峡，望见开阔的太平洋",
+   "year": "1520 · 麦哲伦海峡",
+   "tag": "探索发现",
+   "potential": 7,
+   "status": "candidate",
+   "recommend": "中",
+   "pitch": "1520 年瞭望手在桅顶望见水道尽头重新开阔的海面，雾散处天光落满船帆（补探索 candidate 深度）",
+   "proposedDate": "2026-12-20",
+   "reason": null
+  },
+  {
+   "topicId": "T100",
+   "title": "伽利略的第一夜月面",
+   "event": "1609年伽利略以自制望远镜观测月球，发现月面山影与环形山",
+   "year": "1609 · 帕多瓦",
+   "tag": "科技",
+   "potential": 8,
+   "status": "candidate",
+   "recommend": "高",
+   "pitch": "1609 年他把望远镜对准月亮，镜中明暗交界线上山影第一次显现（科技 approved 仅 T016 低一条，Rule-508 光学家族）",
+   "proposedDate": "2026-12-20",
+   "reason": null
+  },
+  {
+   "topicId": "T101",
+   "title": "金门大桥的最后一根铆钉",
+   "event": "1937年金门大桥建成通车，桥身合龙",
+   "year": "1937 · 旧金山",
+   "tag": "营造",
+   "potential": 7,
+   "status": "candidate",
+   "recommend": "中",
+   "pitch": "1937 年无名铆工在塔顶打下合龙前最后一铆，雾中桥身第一次连成一线（补营造 candidate 为 0，合龙一瞬）",
+   "proposedDate": "2026-12-20",
+   "reason": null
+  },
+  {
+   "topicId": "T102",
+   "title": "大宪章的蜡封",
+   "event": "1215年英格兰国王约翰在兰尼米德草地加盖王玺于大宪章",
+   "year": "1215 · 兰尼米德",
+   "tag": "政治转折",
+   "potential": 8,
+   "status": "candidate",
+   "recommend": "高",
+   "pitch": "1215 年草地帐中，书记官把王玺压进热蜡，蜡面纹章在烛光中一次成形（补政治深度，Rule-508 物质现象）",
+   "proposedDate": "2026-12-20",
+   "reason": null
   }
  ],
  "creditDays": [
+  {
+   "date": "2026-12-22",
+   "generations": 1,
+   "creditEstimate": 90,
+   "note": "第69夜 T077 笛卡尔的炉边之夜（思想）；基线 2.0/15s；submit_once 一次提交；质量夜判定：触发条件 a 不满足（recommend 中、potential 7，非新标签首作），走基线；账期累计 12 次／1080 分，配额 0/6 保持"
+  },
+  {
+   "date": "2026-12-21",
+   "generations": 1,
+   "creditEstimate": 90,
+   "note": "第68夜 T079 威尼斯：黎明的第一桨（日常）；基线 2.0/15s；submit_once 一次提交；账期累计 11 次／990 分，配额 0/6 保持"
+  },
   {
    "date": "2026-12-18",
    "generations": 1,
@@ -1725,14 +1804,14 @@
   "priceSd20": 90,
   "priceSd25": 300,
   "cycleLabel": "2026-12-11 ~ 2027-01-11（账期）",
-  "cycleSubmissions": 10,
-  "cycleSpentEstimate": 900,
-  "weekLabel": "2026-W50",
+  "cycleSubmissions": 12,
+  "cycleSpentEstimate": 1080,
+  "weekLabel": "2026-W51",
   "weekSpent": 720,
   "balanceActual": 0,
   "quotaUsed": 0,
   "quotaTotal": 6
  },
- "sourceUpdated": "2026-12-18",
- "latestInsight": "2026-W50"
+ "sourceUpdated": "2026-12-21",
+ "latestInsight": "2026-W51"
 }
