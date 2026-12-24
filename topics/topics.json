@@ -257,11 +257,13 @@
       "tag": "科技",
       "potential": 6,
       "risk_note": "苹果轶事本身C",
-      "status": "approved",
+      "status": "used",
       "source": "seed",
       "proposed_date": "2026-08-22",
       "recommend": "低",
-      "pitch": "大瘟疫年的果园之夜。苹果轶事本体置信 C，仅氛围可考。"
+      "pitch": "大瘟疫年的果园之夜。苹果轶事本体置信 C，仅氛围可考。",
+      "used_date": "2026-12-24",
+      "project": "2026-12-24-newton-apple-orchard"
     },
     {
       "id": "T017",
