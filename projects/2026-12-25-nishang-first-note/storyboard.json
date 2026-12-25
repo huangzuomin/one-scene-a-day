@@ -1,0 +1,58 @@
+{
+  "segment": "S01",
+  "duration_total": 15,
+  "beats": [
+    {
+      "beat": 1,
+      "time": "0-3.5s",
+      "shot_size": "中景全身跪姿",
+      "angle": "平视微侧",
+      "lens": "50mm",
+      "composition": "乐工居左三分线，纱幔与木柱背景虚化，矮案烛火右前方",
+      "camera": "极缓推近，起于殿内全貌、止于乐工全身",
+      "action": "闭目跪坐怀抱琵琶不动，琴面暗哑无反光",
+      "lighting": "冷青灰暗底，单支烛小亮点",
+      "emotion": "屏息的静",
+      "transition": "视线方向切"
+    },
+    {
+      "beat": 2,
+      "time": "3.5-7s",
+      "shot_size": "中近景（面部与琴同框，非手部单独特写）",
+      "angle": "平视侧面",
+      "lens": "50mm浅景深",
+      "composition": "面庞与琴身上半同框，拨子悬停弦上方",
+      "camera": "缓慢推近后停住",
+      "action": "拨子悬停一秒，屏息，烛火轻晃",
+      "lighting": "烛光只勾面庞一侧，琴面仍暗",
+      "emotion": "将响未响",
+      "transition": "拨子落下动势切"
+    },
+    {
+      "beat": 3,
+      "time": "7-11.5s",
+      "shot_size": "中近景",
+      "angle": "平视侧面",
+      "lens": "50mm",
+      "composition": "琴面占画面中心，衣袖与面庞在侧",
+      "camera": "停住不动，让光完成转折",
+      "action": "拨子触弦第一声，暖光漫过整面琴身与衣袖，他睁眼",
+      "lighting": "整面琴身泛温润金光，弦上细亮线，不是光球不是火焰",
+      "emotion": "敬畏初现",
+      "transition": "睁眼视线切"
+    },
+    {
+      "beat": 4,
+      "time": "11.5-15s",
+      "shot_size": "中景侧影",
+      "angle": "平视侧面",
+      "lens": "50mm",
+      "composition": "乐工居左三分线面朝右方纱幔，烛在右前方",
+      "camera": "极缓拉远后 hold",
+      "action": "望向纱幔不动，琴面金光仍在、弦上亮线可见",
+      "lighting": "冷青灰大底×单烛暖光",
+      "emotion": "余韵",
+      "transition": "定格结束"
+    }
+  ]
+}
