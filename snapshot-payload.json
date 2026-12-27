@@ -1,6 +1,48 @@
 {
  "films": [
   {
+   "topicId": "T084",
+   "title": "霓裳羽衣曲的第一声",
+   "event": "唐玄宗与杨贵妃在骊山华清宫初奏《霓裳羽衣曲》",
+   "year": "约742 · 华清宫",
+   "tag": "艺术",
+   "usedDate": "2026-12-25",
+   "project": "2026-12-25-nishang-first-note",
+   "aiScore": 8.63,
+   "humanRating": null,
+   "humanResult": null,
+   "filmStatus": "film",
+   "resultText": null
+  },
+  {
+   "topicId": "T016",
+   "title": "瘟疫年的苹果园：牛顿的夜晚",
+   "event": "万有引力沉思",
+   "year": "1665",
+   "tag": "科技",
+   "usedDate": "2026-12-24",
+   "project": "2026-12-24-newton-apple-orchard",
+   "aiScore": 8.75,
+   "humanRating": null,
+   "humanResult": null,
+   "filmStatus": "film",
+   "resultText": null
+  },
+  {
+   "topicId": "T086",
+   "title": "大运河的第一锹土",
+   "event": "605年隋炀帝下令开凿通济渠，大运河工程破土",
+   "year": "605 · 洛阳",
+   "tag": "营造",
+   "usedDate": "2026-12-23",
+   "project": "2026-12-23-dayunhe-first-shovel",
+   "aiScore": 8.75,
+   "humanRating": null,
+   "humanResult": null,
+   "filmStatus": "film",
+   "resultText": null
+  },
+  {
    "topicId": "T077",
    "title": "笛卡尔的炉边之夜",
    "event": "1619年11月10日夜，笛卡尔在乌尔姆附近炉边沉思，'我思故我在'成形",
@@ -927,19 +969,6 @@
  ],
  "pool": [
   {
-   "topicId": "T016",
-   "title": "瘟疫年的苹果园：牛顿的夜晚",
-   "event": "万有引力沉思",
-   "year": "1665",
-   "tag": "科技",
-   "potential": 6,
-   "status": "approved",
-   "recommend": "低",
-   "pitch": "大瘟疫年的果园之夜。苹果轶事本体置信 C，仅氛围可考。",
-   "proposedDate": "2026-08-22",
-   "reason": null
-  },
-  {
    "topicId": "T020",
    "title": "黄海海面：致远舰最后的航向",
    "event": "甲午海战",
@@ -1161,32 +1190,6 @@
    "reason": null
   },
   {
-   "topicId": "T084",
-   "title": "霓裳羽衣曲的第一声",
-   "event": "唐玄宗与杨贵妃在骊山华清宫初奏《霓裳羽衣曲》",
-   "year": "约742 · 华清宫",
-   "tag": "艺术",
-   "potential": 7,
-   "status": "approved",
-   "recommend": "中",
-   "pitch": "第一声丝竹起，烛光映亮一排乐器——盛唐的音乐在这一夜有了形状（补艺术 candidate 深度缺口，Rule-508 光学家族）",
-   "proposedDate": "2026-11-29",
-   "reason": null
-  },
-  {
-   "topicId": "T086",
-   "title": "大运河的第一锹土",
-   "event": "605年隋炀帝下令开凿通济渠，大运河工程破土",
-   "year": "605 · 洛阳",
-   "tag": "营造",
-   "potential": 7,
-   "status": "approved",
-   "recommend": "中",
-   "pitch": "第一锹土落下，河水第一次涌入新挖的河道——南北中国从此由一条河连在一起（补营造 candidate 深度缺口）",
-   "proposedDate": "2026-11-29",
-   "reason": null
-  },
-  {
    "topicId": "T087",
    "title": "汴京夜市的第一盏灯",
    "event": "北宋汴京夜市开市，灯笼次第亮起",
@@ -1383,6 +1386,24 @@
   }
  ],
  "creditDays": [
+  {
+   "date": "2026-12-25",
+   "generations": 1,
+   "creditEstimate": 90,
+   "note": "第72夜 T084 霓裳羽衣曲的第一声（艺术）；基线 2.0/15s；submit_once 一次提交；账期累计 15 次／1350 分，配额 0/6 保持"
+  },
+  {
+   "date": "2026-12-24",
+   "generations": 1,
+   "creditEstimate": null,
+   "note": "第71夜 T016 基线 2.0/15s（90 分），一次提交成功"
+  },
+  {
+   "date": "2026-12-23",
+   "generations": 1,
+   "creditEstimate": 90,
+   "note": "第70夜 T086 大运河的第一锹土（营造）；基线 2.0/15s；submit_once 一次提交；账期累计 13 次／1170 分，配额 0/6 保持"
+  },
   {
    "date": "2026-12-22",
    "generations": 1,
@@ -1804,8 +1825,8 @@
   "priceSd20": 90,
   "priceSd25": 300,
   "cycleLabel": "2026-12-11 ~ 2027-01-11（账期）",
-  "cycleSubmissions": 12,
-  "cycleSpentEstimate": 1080,
+  "cycleSubmissions": 15,
+  "cycleSpentEstimate": 1350,
   "weekLabel": "2026-W51",
   "weekSpent": 720,
   "balanceActual": 0,
