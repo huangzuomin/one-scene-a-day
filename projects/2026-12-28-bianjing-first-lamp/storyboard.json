@@ -1,0 +1,58 @@
+{
+  "segment": "S01",
+  "duration_total": 15,
+  "beats": [
+    {
+      "beat": 1,
+      "time": "0-3.5s",
+      "shot_size": "中景全身",
+      "angle": "平视微侧",
+      "lens": "50mm",
+      "composition": "摊主居左三分线站木摊前，长街向右后延伸、两侧店铺虚化",
+      "camera": "极缓推近，起于长街暮色、止于摊主全身",
+      "action": "一手扶着摊檐下未点亮的纸灯笼站着不动，所有灯笼都是暗的纸壳",
+      "lighting": "冷蓝暮色大底，无暖光",
+      "emotion": "开市前的屏息",
+      "transition": "视线方向切"
+    },
+    {
+      "beat": 2,
+      "time": "3.5-7s",
+      "shot_size": "中近景（面部与灯笼同框，非手部单独特写）",
+      "angle": "平视侧面",
+      "lens": "50mm浅景深",
+      "composition": "面庞与纸灯笼同框，火折子在灯下",
+      "camera": "缓慢推近后停住",
+      "action": "抬手把火折子凑近灯芯，停顿一秒",
+      "lighting": "只有火折子一个小火点，灯纸仍暗",
+      "emotion": "将亮未亮",
+      "transition": "火苗动势切"
+    },
+    {
+      "beat": 3,
+      "time": "7-11.5s",
+      "shot_size": "中近景",
+      "angle": "平视侧面",
+      "lens": "50mm",
+      "composition": "第一盏灯居画面中心偏左，长街灯火向右后延伸",
+      "camera": "停住不动，让光完成转折",
+      "action": "火苗站稳、整盏灯透亮暖光漫上面庞，身后灯笼沿街次第亮起",
+      "lighting": "暖黄透纸光漫面庞，长街两列暖黄光点，不是霓虹不是光束",
+      "emotion": "满足初现",
+      "transition": "转头视线切"
+    },
+    {
+      "beat": 4,
+      "time": "11.5-15s",
+      "shot_size": "中景侧影",
+      "angle": "平视侧面",
+      "lens": "50mm",
+      "composition": "摊主居左三分线面朝右方长街，第一盏灯在他头侧入画",
+      "camera": "极缓拉远后 hold",
+      "action": "放下手望向长街不动，第一盏灯仍亮、灯火沿街延伸",
+      "lighting": "冷蓝暮色×两列暖黄灯火",
+      "emotion": "余韵",
+      "transition": "定格结束"
+    }
+  ]
+}

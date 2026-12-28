@@ -1396,11 +1396,13 @@
       "tag": "日常",
       "potential": 7,
       "risk_note": "事件 B 级（宋代夜市与宵禁解除为史料，点灯场景为合理推断）；单主角（灯笼匠/摊主）+夜市单空间+一转折（第一盏灯亮起→整条街次第亮灯）；与 T024 汴京火器（不同事件：夜市 vs 火器）不撞车；Rule-509 冷暖对撞；建议模板A静观",
-      "status": "approved",
+      "status": "used",
       "source": "ai_weekly",
       "proposed_date": "2026-11-29",
       "recommend": "中",
-      "pitch": "暮色里第一盏灯笼亮起，整条街次第亮灯——汴京的夜在这一瞬醒来（补日常 candidate 深度缺口，Rule-509 变体）"
+      "pitch": "暮色里第一盏灯笼亮起，整条街次第亮灯——汴京的夜在这一瞬醒来（补日常 candidate 深度缺口，Rule-509 变体）",
+      "used_date": "2026-12-28",
+      "project": "projects/2026-12-28-bianjing-first-lamp"
     },
     {
       "id": "T088",
