@@ -11,3 +11,5 @@
 - step7: 预算：当日 generations 0<2 可提交；质量夜不触发（recommend中 potential7 非新标签首作，冲刺窗口2027-01-06~10未到），基线2.0/15s 90分，配额0/6。
 - step9: j01 下载完整 5.94MB/15.104s，抽帧15张；招牌可读字泄漏→j02 重拍
 - step10: Critic 69/80（8.63）建议精选（j02 采用版），Rule-508 第43样本
+- step11: 审片页已插卡；gen_site 67 夜；gen_publish 包已生成；明晚 T083（approved 最后 1 条）
+- step12: gitpush_api 推送 fafde7c4
