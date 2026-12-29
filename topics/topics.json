@@ -1334,11 +1334,13 @@
       "tag": "思想",
       "potential": 7,
       "risk_note": "事件 B 级（杏坛讲学为《史记·孔子世家》与后世传统，场景为合理推断）；单主角（孔子）+杏坛单空间+一转折（杏花落→弟子抬头）；杏坛与杏花为 Rule-501 签名帧载体；建议模板A静观",
-      "status": "approved",
+      "status": "used",
       "source": "ai_weekly",
       "proposed_date": "2026-11-29",
       "recommend": "中",
-      "pitch": "杏花落下的午后，老夫子在杏坛上开口，弟子环坐——中国教育的第一课（补思想 candidate 深度缺口）"
+      "pitch": "杏花落下的午后，老夫子在杏坛上开口，弟子环坐——中国教育的第一课（补思想 candidate 深度缺口）",
+      "used_date": "2026-12-29",
+      "project": "2026-12-29-kongzi-xingtan"
     },
     {
       "id": "T084",
